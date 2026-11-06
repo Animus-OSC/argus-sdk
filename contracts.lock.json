@@ -1,0 +1,10 @@
+{
+  "source_repository": "https://github.com/Animus-OSC/argus-open",
+  "source_commit": "bootstrap; contract identity is pinned by the following content hashes",
+  "sha256": {
+    "outcome-v1.schema.json": "9b37b31e79cb0a8bc1b948502ae0c70884a4c813f9a27c79673ae188e9292d06",
+    "task-v1.schema.json": "d8a514c5fd3244d4f2ae7c3f281af3026ce2ad95db2cd371c20800770440f7ae",
+    "plan-v1.schema.json": "17590b47e273341d96c76a932edb5169fa8fd1433dd59c9bb13ace6402c39fcb",
+    "receipt-v1.schema.json": "6955a098441e12b485b8470d055504e1a81b8e390a299b50f391847b4bdf3b1e"
+  }
+}
