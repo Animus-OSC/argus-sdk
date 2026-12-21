@@ -1,10 +1,14 @@
 {
-  "source_repository": "https://github.com/Animus-OSC/argus-open",
-  "source_commit": "bootstrap; contract identity is pinned by the following content hashes",
+  "source_repository": "https://github.com/Animus-OSC/argus-connection",
+  "source_commit": "08828343efa3d2fa86ef4edb00b591327399b382",
+  "sdk_version": "0.2.0",
+  "dialect": "https://json-schema.org/draft/2020-12/schema",
   "sha256": {
-    "outcome-v1.schema.json": "9b37b31e79cb0a8bc1b948502ae0c70884a4c813f9a27c79673ae188e9292d06",
     "task-v1.schema.json": "d8a514c5fd3244d4f2ae7c3f281af3026ce2ad95db2cd371c20800770440f7ae",
     "plan-v1.schema.json": "17590b47e273341d96c76a932edb5169fa8fd1433dd59c9bb13ace6402c39fcb",
-    "receipt-v1.schema.json": "6955a098441e12b485b8470d055504e1a81b8e390a299b50f391847b4bdf3b1e"
+    "receipt-v1.schema.json": "6955a098441e12b485b8470d055504e1a81b8e390a299b50f391847b4bdf3b1e",
+    "outcome-v1.schema.json": "9b37b31e79cb0a8bc1b948502ae0c70884a4c813f9a27c79673ae188e9292d06",
+    "audit-plan-v1.schema.json": "57e3f0a0dafe552ac5086bc0d61814db040531e2051054b088397070526323cc",
+    "audit-results-v1.schema.json": "df1d3b595805703f132ab8bc5919a69279f4f4401672a1bce65e968cde6d9e76"
   }
 }

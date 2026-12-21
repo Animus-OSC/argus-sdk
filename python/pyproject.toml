@@ -1,17 +1,22 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools==84.2.1"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "animus-argus-sdk"
-version = "0.1.0"
-description = "Versioned Argus contract schemas; experimental bootstrap"
+version = "0.2.0"
+description = "Offline JSON Schema contracts for Argus execution and audit"
 requires-python = ">=3.10"
-license = {text = "Apache-2.0"}
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
 dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Animus-OSC/argus-sdk"
+Contracts = "https://github.com/Animus-OSC/argus-connection/tree/08828343efa3d2fa86ef4edb00b591327399b382/schemas"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-argus_sdk = ["schemas/*.json", "py.typed"]
+argus_sdk = ["schemas/*.json", "contracts.lock.json", "py.typed"]

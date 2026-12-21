@@ -2,4 +2,4 @@
 from .contracts import contract_names, load_schema
 
 __all__ = ["contract_names", "load_schema"]
-__version__ = "0.1.0"
+__version__ = "0.2.0"
