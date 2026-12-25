@@ -101,7 +101,7 @@ assert not validator.is_valid({"state": "PASS", "evidence": {}})
 
 В версии 0.2.0 сохранены первые четыре схемы из [SDK 0.1.0](https://github.com/Animus-OSC/argus-sdk/tree/b88c23f6a60a6b1c27bd662cf31656501df9b9c3) и добавлены две схемы аудита. Если ваш код распаковывает кортеж ровно в четыре переменные, перейдите на выбор схем по именам. Для несовместимых изменений требуется новое имя контракта и руководство по миграции.
 
-[Реестр](contracts.lock.json) фиксирует хеши [шести исходных схем](https://github.com/Animus-OSC/argus-connection/tree/08828343efa3d2fa86ef4edb00b591327399b382/schemas). [Проверка совместимости ядра](https://github.com/Animus-OSC/argus-connection/blob/main/docs/SDK-COMPATIBILITY.md) сравнивает схемы с содержимым wheel. [DataLab SDK](https://github.com/Animus-OSC/animus-datalab-sdk) — отдельный клиент. В Argus SDK нет сетевого клиента или MCP-сервера.
+[Реестр](contracts.lock.json) фиксирует хеши [шести исходных схем](https://github.com/Animus-OSC/argus-connection/tree/08828343efa3d2fa86ef4edb00b591327399b382/schemas). [Проверка совместимости ядра](https://github.com/Animus-OSC/argus-connection/blob/main/docs/SDK-COMPATIBILITY.md) сравнивает схемы с содержимым wheel. [Luka SDK](https://github.com/Animus-OSC/luka-sdk) — отдельный клиент. В Argus SDK нет сетевого клиента или MCP-сервера.
 
 ## Разработка
 
@@ -140,5 +140,7 @@ PYTHONPATH="$PWD/python/src" python3 -B -m unittest discover -s python/tests -v
 ---
 
 <p align="center">
+  <a href="https://github.com/Animus-OSC/argus-connection">Argus</a> &nbsp;·&nbsp; <strong>Argus SDK</strong> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/luka-sdk">Luka SDK</a>
+  <br />
   <sub><a href="https://github.com/Animus-OSC">ANIMUS OSC</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/.github/blob/main/CONTRIBUTING.md">Как внести вклад</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/.github/blob/main/SECURITY.md">Безопасность</a> &nbsp;·&nbsp; <a href="LICENSE">Лицензия · Apache-2.0</a></sub>
 </p>

@@ -101,7 +101,7 @@ assert not validator.is_valid({"state": "PASS", "evidence": {}})
 
 0.2.0 ვერსიაში შენარჩუნებულია [0.1.0 ვერსიის](https://github.com/Animus-OSC/argus-sdk/tree/b88c23f6a60a6b1c27bd662cf31656501df9b9c3) ოთხივე სქემა. ჩამონათვალის ბოლოს აუდიტის ორი სქემა დაემატა. ოთხ ცვლადზე მნიშვნელობების პირდაპირ განაწილების ნაცვლად სქემები სახელებით მოიძიეთ. თუ ცვლილება თავსებადობას არღვევს, კონტრაქტს ახალი სახელი სჭირდება. ასევე საჭიროა ახალ ვერსიაზე გადასვლის ინსტრუქცია.
 
-[ექვსივე სქემის ფაილის](https://github.com/Animus-OSC/argus-connection/tree/08828343efa3d2fa86ef4edb00b591327399b382/schemas) საკონტროლო ჯამები [რეესტრშია](contracts.lock.json) დაფიქსირებული. [Argus-ის ბირთვის თავსებადობის შემოწმებისას](https://github.com/Animus-OSC/argus-connection/blob/main/docs/SDK-COMPATIBILITY.md) ეს ფაილები wheel პაკეტში მოთავსებულ სქემებს ედრება. [DataLab SDK](https://github.com/Animus-OSC/animus-datalab-sdk) ცალკე კლიენტია. Argus SDK-ში არც ქსელური კლიენტი შედის და არც MCP სერვერი.
+[ექვსივე სქემის ფაილის](https://github.com/Animus-OSC/argus-connection/tree/08828343efa3d2fa86ef4edb00b591327399b382/schemas) საკონტროლო ჯამები [რეესტრშია](contracts.lock.json) დაფიქსირებული. [Argus-ის ბირთვის თავსებადობის შემოწმებისას](https://github.com/Animus-OSC/argus-connection/blob/main/docs/SDK-COMPATIBILITY.md) ეს ფაილები wheel პაკეტში მოთავსებულ სქემებს ედრება. [Luka SDK](https://github.com/Animus-OSC/luka-sdk) ცალკე კლიენტია. Argus SDK-ში არც ქსელური კლიენტი შედის და არც MCP სერვერი.
 
 ## პროგრამის განვითარება
 
@@ -140,5 +140,7 @@ PYTHONPATH="$PWD/python/src" python3 -B -m unittest discover -s python/tests -v
 ---
 
 <p align="center">
+  <a href="https://github.com/Animus-OSC/argus-connection">Argus</a> &nbsp;·&nbsp; <strong>Argus SDK</strong> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/luka-sdk">Luka SDK</a>
+  <br />
   <sub><a href="https://github.com/Animus-OSC">ANIMUS OSC</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/.github/blob/main/CONTRIBUTING.md">წვლილის შეტანა</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/.github/blob/main/SECURITY.md">უსაფრთხოება</a> &nbsp;·&nbsp; <a href="LICENSE">ლიცენზია · Apache-2.0</a></sub>
 </p>

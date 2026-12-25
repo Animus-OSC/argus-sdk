@@ -101,7 +101,7 @@ assert not validator.is_valid({"state": "PASS", "evidence": {}})
 
 Version 0.2.0 preserves the original four schemas from [SDK 0.1.0](https://github.com/Animus-OSC/argus-sdk/tree/b88c23f6a60a6b1c27bd662cf31656501df9b9c3) and appends the two audit schemas. Replace fixed four-value unpacking with named lookups. Breaking changes require a new contract name and a migration guide.
 
-The [six schema files](https://github.com/Animus-OSC/argus-connection/tree/08828343efa3d2fa86ef4edb00b591327399b382/schemas) are pinned in the [registry](contracts.lock.json). The [core compatibility check](https://github.com/Animus-OSC/argus-connection/blob/main/docs/SDK-COMPATIBILITY.md) compares them with the files inside the wheel. [DataLab SDK](https://github.com/Animus-OSC/animus-datalab-sdk) is a separate client. Argus SDK has no network client or MCP server.
+The [six schema files](https://github.com/Animus-OSC/argus-connection/tree/08828343efa3d2fa86ef4edb00b591327399b382/schemas) are pinned in the [registry](contracts.lock.json). The [core compatibility check](https://github.com/Animus-OSC/argus-connection/blob/main/docs/SDK-COMPATIBILITY.md) compares them with the files inside the wheel. [Luka SDK](https://github.com/Animus-OSC/luka-sdk) is a separate client. Argus SDK has no network client or MCP server.
 
 ## Development
 
@@ -140,5 +140,7 @@ The package includes the registry, [license](LICENSE) and [notices](NOTICE). The
 ---
 
 <p align="center">
+  <a href="https://github.com/Animus-OSC/argus-connection">Argus</a> &nbsp;·&nbsp; <strong>Argus SDK</strong> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/luka-sdk">Luka SDK</a>
+  <br />
   <sub><a href="https://github.com/Animus-OSC">ANIMUS OSC</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/.github/blob/main/CONTRIBUTING.md">Contributing</a> &nbsp;·&nbsp; <a href="https://github.com/Animus-OSC/.github/blob/main/SECURITY.md">Security</a> &nbsp;·&nbsp; <a href="LICENSE">License · Apache-2.0</a></sub>
 </p>
